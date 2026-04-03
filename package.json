@@ -1,0 +1,53 @@
+{
+  "name": "tabby-quick-snips",
+  "version": "0.1.0",
+  "description": "Quick alias snippets plugin for Tabby Terminal",
+  "author": "Tamer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tamert/tabby-quick-snips.git"
+  },
+  "homepage": "https://github.com/tamert/tabby-quick-snips#readme",
+  "bugs": {
+    "url": "https://github.com/tamert/tabby-quick-snips/issues"
+  },
+  "main": "dist/index.js",
+  "typings": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "tabby",
+    "tabby-plugin",
+    "terminal",
+    "autocomplete",
+    "snippets",
+    "quick-commands"
+  ],
+  "scripts": {
+    "build": "webpack --mode production",
+    "watch": "webpack --mode development --watch"
+  },
+  "peerDependencies": {
+    "@angular/common": "^15.2.10",
+    "@angular/core": "^15.2.10",
+    "tabby-core": "^1.0.163",
+    "tabby-settings": "^1.0.163",
+    "tabby-terminal": "^1.0.163"
+  },
+  "devDependencies": {
+    "@angular/common": "^15.2.10",
+    "@angular/core": "^15.2.10",
+    "@types/node": "^18.19.130",
+    "tabby-core": "^1.0.163",
+    "tabby-settings": "^1.0.163",
+    "tabby-terminal": "^1.0.163",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.4.5",
+    "webpack": "^5.91.0",
+    "webpack-cli": "^5.1.4"
+  }
+}
